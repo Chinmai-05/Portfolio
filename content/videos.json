@@ -1,0 +1,134 @@
+[
+  {
+    "id": "showreel-2026",
+    "title": "Official Shny Fx Showreel",
+    "category": "Showreel",
+    "url": "https://drive.google.com/file/d/1TUaMNWx-US9VlHkUDPXIDAUsmAsymLiG/view?usp=drive_link",
+    "thumbnail": "http://drive.google.com/file/d/1j7KOVqQsFKGZdJWoffh9TewKUkHU0RuD/view",
+    "orientation": "horizontal",
+    "description": "Cinematic montage showcasing rhythm editing, fast-paced transitions, sound design, and color grading.",
+    "tools": [
+      "Premiere Pro",
+      "After Effects"
+    ],
+    "date": "2026-01-15",
+    "featured": true,
+    "beforeUrl": "",
+    "afterUrl": ""
+  },
+  {
+    "id": "cinematic-reel-vertical",
+    "title": "Cinematic Reel",
+    "category": "Reels/Shorts",
+    "url": "https://youtube.com/shorts/Bi6sX5gmA4Q",
+    "thumbnail": "",
+    "orientation": "vertical",
+    "description": "Fast-cut 9:16 vertical edit optimized for Instagram Reels and YouTube Shorts with dynamic typography and SFX.",
+    "tools": [
+      "After Effects"
+    ],
+    "date": "2026-02-10",
+    "featured": false,
+    "beforeUrl": "",
+    "afterUrl": ""
+  },
+  {
+    "id": "commercial-color-grade",
+    "title": "Commercial Color Grading & Mood",
+    "client": "atman.fx",
+    "category": "Reels/Shorts",
+    "url": "https://drive.google.com/file/d/1y_dXWTCKhoViqNppFs5s13sU6n3KaGzv/view?usp=sharing",
+    "thumbnail": "https://drive.google.com/file/d/14EI0Yg-A63fpI56s8oxM9DVvHHzSCCWP/view",
+    "orientation": "horizontal",
+    "description": "A blend of raw energy and cinematic polish with dynamic sound design that brings the intensity of the moment to life.",
+    "tools": [
+      "After Effects"
+    ],
+    "date": "2026-03-01",
+    "featured": false,
+    "beforeUrl": "",
+    "afterUrl": ""
+  },
+  {
+    "id": "motion-graphics-vfx",
+    "title": "Motion Graphics and Vfx Story Telling Edit",
+    "category": "Motion/VFX",
+    "url": "https://youtu.be/TXk8LX8e4rM",
+    "thumbnail": "",
+    "orientation": "horizontal",
+    "description": "3D camera tracking, particle effects, kinetic text transitions, and sound-synced impact hits.",
+    "tools": [
+      "After Effects",
+      "Element 3D"
+    ],
+    "date": "2026-03-20",
+    "featured": false,
+    "beforeUrl": "",
+    "afterUrl": ""
+  },
+  {
+    "id": "gaming-anime-edit-vertical",
+    "title": "My Hero Arc Brand - Promo Edit",
+    "client": "My Hero Arc Brand",
+    "category": "Personal Edits",
+    "url": "https://drive.google.com/file/d/1BTvWUnjfWGannF2xf33qYg9SVh0RsoBX/view?usp=sharing",
+    "thumbnail": "https://drive.google.com/file/d/1SSujCFfEl5fDa2LKcXTdMsKf7SkzE4a_/view",
+    "orientation": "vertical",
+    "description": "Smooth velocity curves, RSMB motion blur, beat drops, and clean screen pumps for social media.",
+    "tools": [
+      "After Effects",
+      "Twixtor",
+      "Sapphire"
+    ],
+    "date": "2026-04-05",
+    "featured": false,
+    "beforeUrl": "",
+    "afterUrl": ""
+  },
+  {
+    "id": "docu-longform-edit",
+    "title": "Cinematic montage and Storytelling Edit",
+    "category": "Reels/Shorts",
+    "url": "https://youtu.be/nQJHF6LojNA",
+    "thumbnail": "",
+    "orientation": "horizontal",
+    "description": "Cinematic montage showcasing rhythm editing, fast-paced transitions, sound design, and color grading",
+    "tools": [
+      "After Effects"
+    ],
+    "date": "2026-04-18",
+    "featured": false,
+    "beforeUrl": "",
+    "afterUrl": ""
+  },
+  {
+    "id": "maheshwari-events-edit",
+    "title": "Maheshwari Events Edit",
+    "client": "Maheshwari Events",
+    "category": "Fast-paced, Trending Reel",
+    "url": "https://drive.google.com/file/d/1PcWO_N4pLVtuJQlBlZ0ohKT_Ei5EJpib/view?usp=drive_link",
+    "thumbnail": "https://drive.google.com/file/d/1ynNeQ_163L61hG0WmG2kYp9Z-F_AGTTM/view",
+    "orientation": "horizontal",
+    "description": "",
+    "tools": [],
+    "date": "2026-12-01",
+    "featured": false,
+    "beforeUrl": "",
+    "afterUrl": ""
+  },
+  {
+    "id": "gojo-edit",
+    "title": "Gojo Edit",
+    "client": "Immortal",
+    "category": "Fast-paced, Trending Reel",
+    "url": "https://drive.google.com/file/d/1YsYb5cHvYR47oT5IOCJX201ZHi5jb_uK/view?usp=sharing",
+    "thumbnail": "https://drive.google.com/file/d/1DjhcMFe1YUvyT1r0Kf8t_tog4jzk5h-J/view",
+    "orientation": "horizontal",
+    "description": "",
+    "tools": [],
+    "date": "2026-12-01",
+    "featured": false,
+    "beforeUrl": "",
+    "afterUrl": ""
+  }
+]

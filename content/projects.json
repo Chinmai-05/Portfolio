@@ -1,0 +1,95 @@
+[
+  {
+    "id": "financial-fraud-detection-aml",
+    "title": "Automated Financial Fraud Detection & AML System",
+    "year": 2026,
+    "summary": "Graph neural network and machine learning pipeline detecting multi-hop money-laundering patterns with hybrid classification.",
+    "highlights": [
+      "Graph neural network pipeline detecting complex multi-hop money-laundering patterns and suspicious transaction flows.",
+      "Hybrid GraphSAGE + XGBoost classifier designed for robust fraud detection under severe class imbalance.",
+      "FastAPI real-time inference service with millisecond response latency.",
+      "Interactive Streamlit & PyVis dashboard featuring GNNExplainer attribution and topology maps."
+    ],
+    "tech": [
+      "PyTorch Geometric",
+      "GraphSAGE",
+      "XGBoost",
+      "FastAPI",
+      "Streamlit",
+      "Python"
+    ],
+    "repoUrl": "https://github.com/Chinmai-05",
+    "demoUrl": "",
+    "videoUrl": "",
+    "images": [],
+    "featured": true
+  },
+  {
+    "id": "ai-social-media-agent",
+    "title": "AI-Powered Social Media Agent",
+    "year": 2026,
+    "summary": "Autonomous multi-platform content-generation agent with streaming generation and human-in-the-loop review.",
+    "highlights": [
+      "Autonomous content-generation agent supporting multi-platform extraction and schema validation.",
+      "Real-time token streaming and automated format checks for varied social platforms.",
+      "Built-in human-in-the-loop review pipeline with approval and iterative editing controls."
+    ],
+    "tech": [
+      "Python",
+      "Streamlit",
+      "OpenAI APIs",
+      "REST APIs",
+      "Git"
+    ],
+    "repoUrl": "https://github.com/Chinmai-05",
+    "demoUrl": "",
+    "videoUrl": "",
+    "images": [],
+    "featured": true
+  },
+  {
+    "id": "algorithm-execution-visualizer",
+    "title": "Algorithm Execution Visualizer",
+    "year": 2025,
+    "summary": "Desktop GUI animating sorting and graph-search algorithms in real time with dynamic complexity tracking.",
+    "highlights": [
+      "Desktop GUI animating complex sorting and graph-search algorithms in real time.",
+      "Custom array generators, step-by-step traversal modes, and dynamic speed throttles.",
+      "Built-in time-complexity analyzers and visual data-structure state inspectors."
+    ],
+    "tech": [
+      "Python",
+      "Tkinter",
+      "DSA",
+      "GUI"
+    ],
+    "repoUrl": "https://github.com/Chinmai-05",
+    "demoUrl": "",
+    "videoUrl": "",
+    "images": [],
+    "featured": false
+  },
+  {
+    "id": "iot-smart-hospital-ward-monitoring",
+    "title": "IoT Smart Hospital Ward Monitoring System",
+    "year": 2026,
+    "summary": "Edge IoT pipeline for real-time occupancy and environmental telemetry with automated alert triggers.",
+    "highlights": [
+      "Edge telemetry pipeline built on ESP32 microcontrollers streaming over MQTT.",
+      "Node-RED automation workflows orchestrating device state and alert rules.",
+      "InfluxDB Cloud time-series store with live operational and ward status dashboards."
+    ],
+    "tech": [
+      "ESP32",
+      "MQTT",
+      "Node-RED",
+      "InfluxDB Cloud",
+      "IoT"
+    ],
+    "repoUrl": "https://github.com/Chinmai-05",
+    "demoUrl": "",
+    "videoUrl": "",
+    "images": [],
+    "featured": false
+  }
+]

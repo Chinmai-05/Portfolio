@@ -1,0 +1,58 @@
+{
+  "education": [
+    {
+      "institution": "Don Bosco Institute of Technology (VTU)",
+      "degree": "B.E. in Computer Science and Engineering",
+      "period": "2023 – 2027",
+      "score": "CGPA: 8.88 / 10 (through 6th sem)",
+      "details": "Core focus on Data Structures, Algorithms, Distributed Systems, Graph ML, and Full-Stack Engineering."
+    },
+    {
+      "institution": "Class XII (CBSE)",
+      "degree": "Senior Secondary Education (PCM + CS)",
+      "period": "2023",
+      "score": "90%",
+      "details": "Strong foundation in Computer Science, Mathematics, and Physics."
+    },
+    {
+      "institution": "Class X (CBSE)",
+      "degree": "Secondary Education",
+      "period": "2021",
+      "score": "85%",
+      "details": "Excellence in Mathematics and Science fundamentals."
+    }
+  ],
+  "leadership": [
+    {
+      "organization": "Tridha Cultural Club — DBIT",
+      "period": "March 2025 – Present",
+      "featured": true,
+      "tagline": "Premier Cultural & Student Body Organization at DBIT",
+      "roles": [
+        {
+          "title": "External Affairs Manager",
+          "period": "August 2026 – Present",
+          "description": "Leading inter-collegiate communications, institutional partnerships, guest artist liaisons, and high-visibility outreach initiatives across VTU cultural circuits."
+        },
+        {
+          "title": "Head of Media",
+          "period": "March 2025 – July 2026",
+          "description": "Spearheaded media production, event aftermovies, dynamic social media campaigns, and visual identity design; mentored junior content creators."
+        }
+      ]
+    },
+    {
+      "organization": "AWS Student Builder Group — DBIT",
+      "role": "Core Member (Tech & Media)",
+      "period": "2026 – Present",
+      "description": "Organize and facilitate hands-on technical workshops and cloud architecture seminars."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "RDBMS and Java Servlets",
+      "issuer": "Infosys Springboard",
+      "date": "Certified"
+    }
+  ]
+}

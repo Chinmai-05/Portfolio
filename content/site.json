@@ -1,0 +1,22 @@
+{
+  "name": "CHINMAI GOUTHAM K V",
+  "brand": "Shny Fx",
+  "taglines": {
+    "developer": "Software Developer & SDE Candidate crafting scalable systems, ML pipelines, and reactive architectures.",
+    "editor": "Freelance Video Editor & Motion Designer crafting high-impact cinematic visual stories."
+  },
+  "bio": "CS undergrad who also edits videos. Just a guy who makes edits for fun, blending technical problem-solving with cinematic visual design.",
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/chinmai-goutham-k-v-40372a325",
+    "github": "https://github.com/Chinmai-05",
+    "leetcode": "https://leetcode.com/u/ChinmaiGoutham/",
+    "instagram": "https://www.instagram.com/shny.fx/",
+    "youtube": "https://www.youtube.com/@ShnyFx",
+    "fiverr": "https://www.fiverr.com/s/qbj5lm9"
+  },
+  "resume": "/resume.pdf",
+  "phone": "+91 9445279369",
+  "showPhone": false,
+  "location": "Bengaluru, Karnataka",
+  "contactKey": ""
+}

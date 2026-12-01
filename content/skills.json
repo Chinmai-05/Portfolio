@@ -1,0 +1,42 @@
+{
+  "developer": {
+    "languages": ["Python", "Java", "SQL", "C/C++"],
+    "frameworks": [
+      "PyTorch Geometric",
+      "XGBoost",
+      "Scikit-learn",
+      "FastAPI",
+      "Streamlit",
+      "Tkinter",
+      "Pandas",
+      "NumPy"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Postman",
+      "REST APIs",
+      "LLM API Integration",
+      "Node-RED",
+      "InfluxDB"
+    ],
+    "core": [
+      "DSA",
+      "OOP",
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks"
+    ]
+  },
+  "editor": [
+    "Video Editing",
+    "Color Grading",
+    "Motion Graphics",
+    "Sound Design",
+    "Short-form/Reels Editing",
+    "Kinetic Typography",
+    "Velocity & Flow Pacing",
+    "Visual Effects (VFX)"
+  ],
+  "editorNote": "Customize this list directly in content/skills.json to reflect your current creative toolkit."
+}
